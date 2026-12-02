@@ -1,8 +1,21 @@
 {
   "name": "node-translate",
-  "version": "1.0.0",
-  "description": "node-translate",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "CLI translator using a local llama.cpp server for Chinese-English translation",
+  "main": "lib/index",
+  "keywords": [
+    "translate",
+    "translation",
+    "chinese",
+    "english",
+    "llama.cpp",
+    "llm",
+    "cli"
+  ],
+  "files": [
+    "lib",
+    "CHANGELOG.md"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/itellyouu/node-translate.git"
@@ -18,5 +31,12 @@
   "homepage": "https://github.com/itellyouu/node-translate#readme",
   "dependencies": {
     "colors": "^1.1.2"
+  },
+  "scripts": {
+    "link": "npm link",
+    "unlink": "npm unlink -g node-translate"
+  },
+  "engines": {
+    "node": ">=14"
   }
 }
